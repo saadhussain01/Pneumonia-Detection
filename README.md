@@ -38,20 +38,12 @@ This project demonstrates a complete **end-to-end machine learning pipeline**, f
 
 ---
 
-## 🖥️ Demo
 
-![App Screenshot](./screenshot.png)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Abhhiiissshhek/pneumonia-detection/main/screenshot.png" width="800"/>
-</p>
-
----
 
 ## ⚙️ Installation & Usage
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/saadhussain01/Pneumonia-Detection
 cd pneumonia-detection
 pip install -r requirements.txt
 streamlit run app.py
